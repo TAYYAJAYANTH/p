@@ -1,4 +1,6 @@
-n1 = int(input("num1:"))
-n2 = int(input("num2:"))
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-print(f"sum:{n1+n2}")
+def add2numbers(x, y):
+    print("The sum is:", x + y)
+add2numbers(a, b)
